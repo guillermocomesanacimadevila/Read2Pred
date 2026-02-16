@@ -1,0 +1,26 @@
+# Nextflow
+work/
+.nextflow*
+.nextflow/
+
+# Outputs
+results/
+outputs/
+qc/
+aln/
+
+# Data
+data/
+
+# Python
+__pycache__/
+*.pyc
+
+# macOS
+.DS_Store
+
+# envs
+.env
+.envs/
+*.env
+
